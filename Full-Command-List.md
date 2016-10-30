@@ -36,6 +36,6 @@ Welcome to the ShinobuBot wiki!
 |Command       |Arguments|
 |-------|---------|
 |.learn regexp\|response|Tells Shinobu to learn that every time the regexp pattern is matched, to respond with `response`.  There are built in prefixes and suffixes to make certain patterns easier.  For example, `.learn hi|how are you?` will never respond to `high score` or something like that.  The `hi` must be in a message of its own, or a word of its own.  It will respond to `hi there`.  The `regexp` argument will take any regular expression.  There are, however, built in safeguards against simple expressions such as `[a-z]+`, Shinobu will not learn these.  Multiple varying responses can be added by multiple learn commands.  `.learn hi|hey` followed by `.learn hi|hello` will cause Shinobu to alternate between hello and hey randomly whenever she sees `hi`.|
-|.unlearn reqexp|Will tell Shinobu to forget the regular expression provided.|
+|.unlearn regexp|Will tell Shinobu to forget the regular expression provided.|
 |.relookup message| Will give the first learned pattern that matches the message and its responses.|
 |.block regexp| Will tell Shinobu to never learn the given regular expression.|
